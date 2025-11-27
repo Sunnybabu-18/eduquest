@@ -1,0 +1,20 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "title": "React Fundamentals",
+      "instructor": "Rahul Verma",
+      "duration": "3 Weeks",
+      "price": "1499",
+      "description": "Learn React from scratch."
+    },
+    {
+      "id": "4129",
+      "title": "AIML",
+      "instructor": "Prakash",
+      "duration": "2hrs",
+      "price": "599",
+      "description": "learn AIML"
+    }
+  ]
+}
